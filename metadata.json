@@ -1,0 +1,7 @@
+{
+  "name": "AI Interview Simulator",
+  "description": "An AI-powered job interview simulator that allows you to practice with realistic avatars and receive instant feedback on your performance. Hone your skills in a safe and constructive environment.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
