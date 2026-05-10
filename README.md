@@ -40,7 +40,7 @@ npm install
 
 ### Configure environment
 
-Create `/home/runner/work/Interview-Simulator/Interview-Simulator/.env.local`:
+Create a `.env.local` file in the project root:
 
 ```env
 GEMINI_API_KEY=your_api_key_here
